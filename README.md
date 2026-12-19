@@ -6,7 +6,7 @@
 
 <h3><a href="https://github.com/siinwook/Amplified-Gram-Anchoring">Amplified Gram Anchoring</a></h3>
 
-<p><strong>Can strengthening similarities between image patches improve dense prediction?</strong> I compared three teacher targets over 1,500 refinement steps, starting from the same DINOv2-S/14 weights.</p>
+<p><strong>Can selectively strengthening strong similarities between image patches improve dense prediction?</strong> I compared three teacher targets over 1,500 refinement steps, starting from the same DINOv2-S/14 weights.</p>
 
 <p>In a single-seed frozen-probe evaluation on VOC 2012, standard Gram anchoring scored 77.19% mIoU. Amplification alone scored 76.88%, and amplification with Higham correction reached <strong>78.13%</strong>.</p>
 
