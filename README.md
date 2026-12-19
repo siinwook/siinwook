@@ -1,6 +1,6 @@
 <p><img src="assets/vision.png" width="100%" alt="Sinwook Kang · Computer Science at Korea University · Computer Vision, Self-Supervised Learning and 3D Vision"></p>
 
-<p>I'm a computer science undergraduate at Korea University. I study how vision models encode spatial relationships between image patches.</p>
+<p>I'm a computer science undergraduate at Korea University. I'm a computer science undergraduate at Korea University. I study how vision models learn visual representations and understand the spatial structure of the physical world.</p>
 
 <h2>Independent research</h2>
 
