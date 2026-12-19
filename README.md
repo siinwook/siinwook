@@ -21,7 +21,7 @@
 <table>
   <tr>
     <td align="center" width="148"><a href="https://github.com/siinwook/DINO-Style-Self-Supervised-Learning-from-Scratch"><img src="assets/dino.png" width="112" alt="DINO"></a></td>
-    <td>I tested multi-crop training with a k-NN classifier and visualized how attention shifted across image patches.</td>
+    <td>I implemented DINO from scratch and tracked how frozen k-NN accuracy and patch attention evolved across four pretraining checkpoints.</td>
   </tr>
   <tr>
     <td align="center" width="148"><a href="https://github.com/siinwook/Vision-Transformer-and-Knowledge-Distillation-from-Scratch"><img src="assets/vit.png" width="112" alt="ViT + DeiT"></a></td>
