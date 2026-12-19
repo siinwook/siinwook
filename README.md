@@ -33,6 +33,6 @@
   </tr>
 </table>
 
-<p><strong>Currently studying</strong> &nbsp; Multi-view geometry, camera models and epipolar constraints.</p>
+<p><strong>Currently studying</strong> &nbsp; 3D reconstruction, multi-view geometry, camera models, epipolar constraints and structure from motion.</p>
 
 <p><strong>Tools</strong> &nbsp; <code>Python</code> <code>PyTorch</code> <code>NumPy</code> <code>Matplotlib</code> &nbsp; · &nbsp; <a href="https://solved.ac/nansw07">solved.ac</a></p>
