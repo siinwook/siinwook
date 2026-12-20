@@ -8,7 +8,7 @@
 
 <p><strong>Can selectively amplifying high patch similarities improve dense prediction?</strong> Inspired by DINOv3's Gram Anchoring, I proposed a nonlinear transformation of teacher patch similarities and investigated its effect on dense visual representations.</p>
 
-<p>In a single-seed frozen-probe evaluation, AGA-H improved mIoU from 77.19% to <strong>78.13%</strong> on PASCAL VOC 2012 and from 40.12% to <strong>41.17%</strong>> on ADE20K compared with standard Gram Anchoring.</p> 
+<p>In a single-seed frozen-probe evaluation, AGA-H improved mIoU from 77.19% to <strong>78.13%</strong> on PASCAL VOC 2012 and from 40.12% to <strong>41.17%</strong> on ADE20K compared with standard Gram Anchoring.</p> 
 
 <p>
   <a href="https://github.com/siinwook/Amplified-Gram-Anchoring/blob/main/report/AGA_report.pdf"><img src="assets/report.png" height="29" alt="Report"></a>
