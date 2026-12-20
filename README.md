@@ -4,6 +4,12 @@
 
 <h2>Independent research</h2>
 
+<p align="center">
+  <a href="https://github.com/siinwook/Amplified-Gram-Anchoring">
+    <img src="https://raw.githubusercontent.com/siinwook/Amplified-Gram-Anchoring/main/results/figures/aga_method.png" width="100%" alt="Amplified Gram Anchoring (AGA) method">
+  </a>
+</p>
+
 <h3><a href="https://github.com/siinwook/Amplified-Gram-Anchoring">Amplified Gram Anchoring</a></h3>
 
 <p><strong>Can selectively amplifying high patch similarities improve dense prediction?</strong> Inspired by DINOv3's Gram Anchoring, I proposed a nonlinear transformation of teacher patch similarities and investigated its effect on dense visual representations.</p>
